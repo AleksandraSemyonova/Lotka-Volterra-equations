@@ -30,9 +30,12 @@
 
 Чтобы Python нашёл все модули, перед запуском нужно указать пути через переменную окружения PYTHONPATH.
 
+Важно: запускать нужно из родительской папки (C:\MyPhytonProjects), а не из Lotka-Volterra equations.
+
 Windows (PowerShell):
 
-    $env:PYTHONPATH="C:\MyPhytonProjects;C:\MyPhytonProjects\Lotka-Volterra equations"
+    cd C:\MyPhytonProjects
+    $env:PYTHONPATH="C:\MyPhytonProjects\Lotka-Volterra equations;C:\MyPhytonProjects"
     python bin/run
 
 Linux / macOS:
@@ -40,20 +43,6 @@ Linux / macOS:
     export PYTHONPATH="/path/to/MyPhytonProjects:/path/to/MyPhytonProjects/Lotka-Volterra equations"
     python3 bin/run
 
-### Windows (PowerShell)
-
-    $env:PYTHONPATH="C:\MyPhytonProjects"
-    python main_program.py
-
-### Windows (cmd)
-
-    set PYTHONPATH=C:\MyPhytonProjects
-    python main_program.py
-
-### Linux / macOS
-
-    export PYTHONPATH="$(dirname "$PWD")"
-    python3 main_program.py
 
 ### Через run.sh (Linux/macOS)
 
