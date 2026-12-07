@@ -1,4 +1,3 @@
-<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/ba1a6a9b-f4ed-4e1b-b6e3-d2c30c88c46f" /># Визуализация модели Лотки-Вольтерра
 
 Описание
 
@@ -16,23 +15,30 @@
     matplotlib
     
 ## Настройка пути к примерам
-
-Сценарии моделирования лежат в отдельной папке `example_scenarios`, которая находится **рядом** с папкой проекта (не внутри неё).
-
 Структура папок должна быть такой:
 
     C:\MyPhytonProjects\
-    ├── Lotka-Volterra equations\   ← папка проекта
-    │   ├── main_program.py
+    ├── Lotka-Volterra equations\   
     │   ├── validator.py
     │   ├── solver.py
-    │   ├── visualizer.py
-    │   └── run.sh
-    └── example_scenarios\          ← отдельная папка с примерами
-        ├── __init__.py
-        └── scenarios.py
+    │   └── visualizer.py
+    ├── example_scenarios\          
+    │   ├── __init__.py
+    │   └── scenarios.py
+    └── bin\                        
+        └── run
 
-Чтобы Python нашёл папку `example_scenarios`, перед запуском нужно указать путь к ней через переменную окружения `PYTHONPATH`.
+Чтобы Python нашёл все модули, перед запуском нужно указать пути через переменную окружения PYTHONPATH.
+
+Windows (PowerShell):
+
+    $env:PYTHONPATH="C:\MyPhytonProjects;C:\MyPhytonProjects\Lotka-Volterra equations"
+    python bin/run
+
+Linux / macOS:
+
+    export PYTHONPATH="/path/to/MyPhytonProjects:/path/to/MyPhytonProjects/Lotka-Volterra equations"
+    python3 bin/run
 
 ### Windows (PowerShell)
 
@@ -102,20 +108,17 @@
 
 Структура проекта:
 
-   Структура проекта:
-
-    Lotka-Volterra equations/
-    ├── main_program.py      — Главная программа
-    ├── validator.py         — Модуль валидации параметров
-    ├── solver.py            — Модуль численного решения ОДУ
-    ├── visualizer.py        — Модуль построения графиков
-    ├── run.sh               — Скрипт запуска для Linux
-    ├── README.md            — Документация
-    └── output/              — Папка для результатов
-
-    example_scenarios/       — Отдельная папка с примерами сценариев
-    ├── __init__.py
-    └── scenarios.py
+ 
+    C:\MyPhytonProjects\
+    ├── Lotka-Volterra equations\   
+    │   ├── validator.py
+    │   ├── solver.py
+    │   └── visualizer.py
+    ├── example_scenarios\          
+    │   ├── __init__.py
+    │   └── scenarios.py
+    └── bin\                        
+        └── run
 
 Автор
 
