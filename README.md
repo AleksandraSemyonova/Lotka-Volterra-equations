@@ -17,7 +17,7 @@
 
 Установка
 
-    pip install -e .
+    python -m pip install -e 
 
 После установки команда `lve.py` доступна из любой папки.
 
