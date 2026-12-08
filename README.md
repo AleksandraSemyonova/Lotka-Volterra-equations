@@ -29,39 +29,35 @@
 
 Запуск всех случаев:
 
-    python bin/lve.py
+    python bin/lve
 
 Для запуска конкретного случая:
 
-    python bin/lve.py --case 0
+    python bin/lve --case 0
 
 По имени случая:
 
-    python bin/lve.py --case-name "Равновесие"
+    python bin/lve --case-name "Равновесие"
 
 Список всех случаев:
 
-    python bin/lve.py --list-cases
+    python bin/lve --list-cases
 
 Интерактивный режим:
 
-    python bin/lve.py --interactive
-
-Параметры из JSON-файла:
-
-    python bin/lve.py my_params.json
+    python bin/lve --interactive
 
 Показать все графики на экране:
 
-    python bin/lve.py --show-all
+    python bin/lve --show-all
 
 Только сохранить, без показа:
 
-    python bin/lve.py --no-show
+    python bin/lve --no-show
 
 Справка:
 
-    python bin/lve.py --help
+    python bin/lve --help
 
 Дополнительно
 
@@ -72,7 +68,7 @@
 Структура проекта:
 
     bin/
-        lve.py              — исполняемый скрипт
+        lve                 — исполняемый скрипт
     tests/
         run_tests.sh        — скрипт тестирования
         test_cases.json     — данные случаев
