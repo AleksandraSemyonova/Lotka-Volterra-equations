@@ -1,4 +1,6 @@
 
+# Визуализация модели Лотки-Вольтерра
+
 Описание
 
 Курсовая работа по моделированию динамики популяций хищников и жертв.
@@ -13,104 +15,56 @@
     python3
 
     matplotlib
-    
-## Настройка пути к примерам
-Структура папок должна быть такой:
 
-    C:\MyPhytonProjects\
-    ├── Lotka-Volterra equations\   
-    │   ├── validator.py
-    │   ├── solver.py
-    │   └── visualizer.py
-    ├── example_scenarios\          
-    │   ├── __init__.py
-    │   └── scenarios.py
-    └── bin\                        
-        └── run
+Установка
 
-Чтобы Python нашёл все модули, перед запуском нужно указать пути через переменную окружения PYTHONPATH.
+    pip install -e .
 
-Важно: запускать нужно из родительской папки (C:\MyPhytonProjects), а не из Lotka-Volterra equations.
-
-Windows (PowerShell):
-
-    cd C:\MyPhytonProjects
-    $env:PYTHONPATH="C:\MyPhytonProjects\Lotka-Volterra equations;C:\MyPhytonProjects"
-    python bin/run
-
-Linux / macOS:
-
-    export PYTHONPATH="/path/to/MyPhytonProjects:/path/to/MyPhytonProjects/Lotka-Volterra equations"
-    python3 bin/run
-
-
-### Через run.sh (Linux/macOS)
-
-Путь к примерам уже настроен автоматически в скрипте `run.sh`, поэтому достаточно просто выполнить:
-
-    chmod +x run.sh
-    ./run.sh
-
-**Важно:** путь в команде `PYTHONPATH` должен указывать на папку, **внутри которой лежит** `example_scenarios`. Если у тебя проект в другом месте, замени путь на свой.
+После установки команда `lve.py` доступна из любой папки.
 
 Пример использования
 
-Чтобы запустить, используйте
+    lve.py
 
-    python3 main_program.py
+Для запуска конкретного случая:
 
-Для запуска конкретного сценария:
+    lve.py --case 0
 
-    python3 main_program.py --scenario 0
+По имени случая:
+
+    lve.py --case-name "Равновесие"
+
+Список всех случаев:
+
+    lve.py --list-cases
 
 Интерактивный режим:
 
-    python3 main_program.py --interactive
+    lve.py --interactive
 
 Показать все графики на экране:
 
-    python3 main_program.py --show-all
+    lve.py --show-all
 
-На Linux можно использовать скрипт:
+Только сохранить, без показа:
 
-    chmod +x run.sh
-    ./run.sh
+    lve.py --no-show
 
-Дополнительно
+Справка:
 
-Доступные флаги запуска:
+    lve.py --help
 
-    --scenario, -s       Запуск конкретного сценария (0, 1, 2)
-    --scenario-name      Запуск сценария по названию
-    --list-scenarios     Показать список сценариев
-    --interactive, -i    Интерактивный ввод параметров
-    --output, -o         Указать папку для результатов
-    --no-show            Не показывать графики на экране
-    --show-all           Показать все графики на экране
-    --help, -h           Справка
 
-Описание сценариев:
+Описание случаев:
 
     0. Равновесие — система в покое, популяции постоянны
     1. Эффективные хищники — быстрые колебания с резкими пиками
     2. Эффективные жертвы — большие амплитуды колебаний
 
-Структура проекта:
-
- 
-    C:\MyPhytonProjects\
-    ├── Lotka-Volterra equations\   
-    │   ├── validator.py
-    │   ├── solver.py
-    │   └── visualizer.py
-    ├── example_scenarios\          
-    │   ├── __init__.py
-    │   └── scenarios.py
-    └── bin\                        
-        └── run
+Все случаи хранятся в tests/test_cases.json.
 
 Автор
 
-Семенова Александра Сергеевна. Студентка Политехнического университета им. Петра Великого второго курса по направлению "Биоинженерия и биоинформатика"
 Курсовая работа по теме "Визуализация модели Лотки-Вольтерра"
 Вариант № 15
+Семенова Александра, студентка второго курса Политехнического университета Петра Великого по направлению "Биоинженерия и биоинформатика"
