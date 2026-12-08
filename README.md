@@ -1,4 +1,3 @@
-
 # Визуализация модели Лотки-Вольтерра
 
 Описание
@@ -24,36 +23,69 @@
 
 Пример использования
 
-    lve.py
+Перед первым запуском создайте папку для результатов:
+
+    mkdir output
+
+Запуск всех случаев:
+
+    python bin/lve.py
 
 Для запуска конкретного случая:
 
-    lve.py --case 0
+    python bin/lve.py --case 0
 
 По имени случая:
 
-    lve.py --case-name "Равновесие"
+    python bin/lve.py --case-name "Равновесие"
 
 Список всех случаев:
 
-    lve.py --list-cases
+    python bin/lve.py --list-cases
 
 Интерактивный режим:
 
-    lve.py --interactive
+    python bin/lve.py --interactive
+
+Параметры из JSON-файла:
+
+    python bin/lve.py my_params.json
 
 Показать все графики на экране:
 
-    lve.py --show-all
+    python bin/lve.py --show-all
 
 Только сохранить, без показа:
 
-    lve.py --no-show
+    python bin/lve.py --no-show
 
 Справка:
 
-    lve.py --help
+    python bin/lve.py --help
 
+Дополнительно
+
+Тестирование:
+
+    bash tests/run_tests.sh
+
+Структура проекта:
+
+    bin/
+        lve.py              — исполняемый скрипт
+    tests/
+        run_tests.sh        — скрипт тестирования
+        test_cases.json     — данные случаев
+    lve/
+        __init__.py         — инициализация пакета
+        constants.py        — константы
+        case_loader.py      — загрузка случаев из JSON
+        solver.py           — численное решение ОДУ
+        validator.py        — валидация параметров
+        visualizer.py       — построение графиков
+    output/                 — папка для результатов (создаётся вручную)
+    setup.py                — установка пакета
+    README.md               — документация
 
 Описание случаев:
 
@@ -67,4 +99,4 @@
 
 Курсовая работа по теме "Визуализация модели Лотки-Вольтерра"
 Вариант № 15
-Семенова Александра, студентка второго курса Политехнического университета Петра Великого по направлению "Биоинженерия и биоинформатика"
+Семенова Александра
